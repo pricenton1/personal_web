@@ -4,21 +4,21 @@
             <div class="mb-4">
                 <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
                 <input type="text" id="name" v-model="form.nama"
-                    class="mt-1 block w-full p-2 border border-gray-300 rounded-md"
+                    class="mt-1 block w-full p-2 border border-gray-500 rounded-md"
                     :class="{'border-red-500 border-2': errors.nama, 'border-gray-300': !errors.nama}" @input="validateName" />
                 <p v-if="errors.nama" class="text-red-500 text-sm">{{ errors.nama }}</p>
             </div>
             <div class="mb-4">
                 <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
                 <input type="email" id="email" v-model="form.email"
-                    class="mt-1 block w-full p-2 border border-gray-300 rounded-md"
+                    class="mt-1 block w-full p-2 border border-gray-500 rounded-md"
                     :class="{'border-red-500 border-2': errors.email, 'border-gray-300': !errors.email}" @blur="validateEmail" />
                 <p v-if="errors.email" class="text-red-500 text-sm">{{ errors.email }}</p>
             </div>
             <div class="mb-4">
                 <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
                 <textarea id="message" v-model="form.message"
-                    class="mt-1 block w-full p-2 border border-gray-300 rounded-md" 
+                    class="mt-1 block w-full p-2 border border-gray-500 rounded-md" 
                     :class="{'border-red-500 border-2': errors.message, 'border-gray-300': !errors.message}"@input="validateMessage" rows="4"></textarea>
                     <p v-if="errors.message" class="text-red-500 text-sm">{{ errors.message }}</p>
             </div>

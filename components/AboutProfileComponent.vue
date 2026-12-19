@@ -24,14 +24,6 @@
                         </div>
                     </div>
 
-                    <!-- Available Badge -->
-                    <div class="mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md shadow-xs border border-emerald-200 text-emerald-700 text-xs font-semibold">
-                        <span class="relative flex h-2.5 w-2.5">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
-                        </span>
-                        <span>Open to Work & Projects</span>
-                    </div>
                 </div>
 
                 <!-- Right Column: Profile Content & Tech Stack -->
@@ -39,7 +31,6 @@
                     
                     <!-- Tag Header -->
                     <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-100 text-pink-700 text-xs md:text-sm font-semibold mb-3 border border-pink-200/60 shadow-xs">
-                        <span>👋</span>
                         <span>ABOUT ME</span>
                     </div>
 
@@ -134,7 +125,7 @@
                         </nuxt-link>
 
                         <a
-                            href="https://drive.google.com/file/d/1nMKqFcQHMbnN-L-pbqSiDlHBrXLOQb_l/view?usp=sharing"
+                            href="https://drive.google.com/file/d/1hIWlSHcbOhe-H1KbUq5CWcIkF382cLMc/view?usp=sharing"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="px-4 py-2.5 rounded-xl text-slate-600 hover:text-pink-600 hover:bg-white/60 font-semibold text-sm transition-all duration-200 flex items-center gap-1.5"
